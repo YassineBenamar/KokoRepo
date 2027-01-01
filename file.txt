@@ -2,4 +2,8 @@ this is file
 Another change
 hi
 hello 
+<<<<<<< HEAD
 lets go to the Another branch
+=======
+this is from login-feature
+>>>>>>> feature/login-feature
