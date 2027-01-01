@@ -3,8 +3,4 @@ Another change
 hi
 Hola 
 hello 
-<<<<<<< HEAD
 lets go to the Another branch
-=======
-this is from login-feature
->>>>>>> feature/login-feature
